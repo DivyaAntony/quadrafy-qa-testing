@@ -1,0 +1,28 @@
+{
+  "name": "quadrafy-qa-testing",
+  "version": "1.0.0",
+  "description": "AI-powered QA testing suite for Quadrafy.org",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:visual": "playwright test --grep @visual",
+    "test:api": "playwright test --grep @api",
+    "test:auth": "playwright test --grep @auth",
+    "test:ai": "node scripts/ai-test-generator.js",
+    "report": "playwright show-report",
+    "install-browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@applitools/eyes-playwright": "^1.19.0",
+    "axe-playwright": "^1.2.3",
+    "lighthouse": "^11.0.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "openai": "^4.20.0",
+    "dotenv": "^16.3.0"
+  }
+}
